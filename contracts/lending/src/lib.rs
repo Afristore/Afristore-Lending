@@ -15,7 +15,7 @@ pub mod storage;
 
 mod oracle;
 
-mod interest;
+pub mod interest;
 
 mod events;
 
